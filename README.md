@@ -1,4 +1,8 @@
-## Hi there 👋
+### Bienvenido a mi perfil de GitHub 👋
+
+![Banner Facundo Sarmiento](github-header-banner.png)
+
+[![Linkedin](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/facundo-sarmiento-9a510a129/)
 
 <!--
 **Sarfac/Sarfac** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
