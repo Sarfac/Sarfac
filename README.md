@@ -1,6 +1,6 @@
 ### Bienvenido a mi perfil de GitHub 👋
 
-![Banner Facundo Sarmiento](github-header-banner.png)
+![Banner Facundo Sarmiento](bannerr.png)
 
 [![Linkedin](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/facundo-sarmiento-9a510a129/)
 
